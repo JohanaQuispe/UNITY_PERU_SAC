@@ -1,0 +1,75 @@
+{
+  "id": "EXP-BD-04",
+  "integrante": "Arroyo Julca, Mishell Alexandra Belen",
+  "titulo": "Escalamiento masivo de volumetría en PySpark",
+  "base_x1_registros": 41172,
+  "escenarios": [
+    {
+      "escenario": "Escala x1 (41,172 registros)",
+      "escala": 1,
+      "movimientos_procesados": 15348,
+      "lecturas_iot_procesadas": 25824,
+      "registros_totales": 41172,
+      "mediana_ms": 1330.45,
+      "min_ms": 1249.62,
+      "max_ms": 1538.53,
+      "std_ms": 130.75,
+      "throughput_reg_s": 30946.0,
+      "rotacion_global_verificada": 0.9917
+    },
+    {
+      "escenario": "Escala x10 (411,720 registros)",
+      "escala": 10,
+      "movimientos_procesados": 153480,
+      "lecturas_iot_procesadas": 258240,
+      "registros_totales": 411720,
+      "mediana_ms": 1252.18,
+      "min_ms": 1213.15,
+      "max_ms": 1820.55,
+      "std_ms": 291.7,
+      "throughput_reg_s": 328803.0,
+      "rotacion_global_verificada": 0.9917
+    },
+    {
+      "escenario": "Escala x50 (2,058,600 registros)",
+      "escala": 50,
+      "movimientos_procesados": 767400,
+      "lecturas_iot_procesadas": 1291200,
+      "registros_totales": 2058600,
+      "mediana_ms": 1146.28,
+      "min_ms": 1079.4,
+      "max_ms": 1210.37,
+      "std_ms": 63.69,
+      "throughput_reg_s": 1795896.0,
+      "rotacion_global_verificada": 0.9917
+    },
+    {
+      "escenario": "Escala x100 (4,117,200 registros)",
+      "escala": 100,
+      "movimientos_procesados": 1534800,
+      "lecturas_iot_procesadas": 2582400,
+      "registros_totales": 4117200,
+      "mediana_ms": 1200.24,
+      "min_ms": 1146.38,
+      "max_ms": 1204.84,
+      "std_ms": 27.79,
+      "throughput_reg_s": 3430314.0,
+      "rotacion_global_verificada": 0.9917
+    }
+  ],
+  "estado": "OK",
+  "duracion_s": 33.6,
+  "fuente": "TOTAL",
+  "tabla_fuente": "workspace.bigdata_experiments.silver_movimientos_total",
+  "modo": "completo",
+  "motor": "Apache Spark 4.2.0",
+  "fecha_ejecucion": "2026-11-27 00:03:08",
+  "entorno": {
+    "soporta_cache": true,
+    "configs_modificables": {
+      "spark.sql.shuffle.partitions": true,
+      "spark.sql.adaptive.enabled": false,
+      "spark.sql.autoBroadcastJoinThreshold": false
+    }
+  }
+}

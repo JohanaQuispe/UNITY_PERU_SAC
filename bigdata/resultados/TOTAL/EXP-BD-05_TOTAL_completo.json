@@ -1,0 +1,115 @@
+{
+  "id": "EXP-BD-05",
+  "integrante": "Cordova Paz, Diego Jason",
+  "titulo": "Particiones de Shuffle y Broadcast Join vs SortMergeJoin en Capa Gold",
+  "dataset_filas": 613920,
+  "escenarios": [
+    {
+      "escenario": "E1: SortMergeJoin + 200 particiones (default)",
+      "shuffle_partitions_pedido": 200,
+      "estrategia_join_pedida": "SortMergeJoin",
+      "estrategia_join_real": "SortMergeJoin",
+      "forzado_con": "hint(\"merge\")",
+      "aqe_activo_compute": "desconocido",
+      "configs_aplicadas": {
+        "shuffle.partitions": true,
+        "coalescePartitions.desactivado": false
+      },
+      "config_valida": true,
+      "particiones_efectivas": false,
+      "repeticiones": 5,
+      "mediana_ms": 1774.11,
+      "promedio_ms": 1825.94,
+      "std_ms": 111.36,
+      "min_ms": 1747.99,
+      "max_ms": 2011.92,
+      "resultado_verificado": 28,
+      "throughput_filas_s": 346044.0,
+      "speedup_vs_default": 1.0
+    },
+    {
+      "escenario": "E2: SortMergeJoin + 64 particiones",
+      "shuffle_partitions_pedido": 64,
+      "estrategia_join_pedida": "SortMergeJoin",
+      "estrategia_join_real": "SortMergeJoin",
+      "forzado_con": "hint(\"merge\")",
+      "aqe_activo_compute": "desconocido",
+      "configs_aplicadas": {
+        "shuffle.partitions": true,
+        "coalescePartitions.desactivado": false
+      },
+      "config_valida": true,
+      "particiones_efectivas": false,
+      "repeticiones": 5,
+      "mediana_ms": 1644.82,
+      "promedio_ms": 1672.48,
+      "std_ms": 80.66,
+      "min_ms": 1593.82,
+      "max_ms": 1796.22,
+      "resultado_verificado": 28,
+      "throughput_filas_s": 373244.0,
+      "speedup_vs_default": 1.08
+    },
+    {
+      "escenario": "E3: SortMergeJoin + 4 particiones",
+      "shuffle_partitions_pedido": 4,
+      "estrategia_join_pedida": "SortMergeJoin",
+      "estrategia_join_real": "SortMergeJoin",
+      "forzado_con": "hint(\"merge\")",
+      "aqe_activo_compute": "desconocido",
+      "configs_aplicadas": {
+        "shuffle.partitions": true,
+        "coalescePartitions.desactivado": false
+      },
+      "config_valida": true,
+      "particiones_efectivas": false,
+      "repeticiones": 5,
+      "mediana_ms": 1649.53,
+      "promedio_ms": 1706.93,
+      "std_ms": 185.65,
+      "min_ms": 1550.28,
+      "max_ms": 2029.31,
+      "resultado_verificado": 28,
+      "throughput_filas_s": 372179.0,
+      "speedup_vs_default": 1.08
+    },
+    {
+      "escenario": "E4: BroadcastHashJoin + 4 particiones",
+      "shuffle_partitions_pedido": 4,
+      "estrategia_join_pedida": "BroadcastHashJoin",
+      "estrategia_join_real": "BroadcastHashJoin",
+      "forzado_con": "F.broadcast()",
+      "aqe_activo_compute": "desconocido",
+      "configs_aplicadas": {
+        "shuffle.partitions": true,
+        "coalescePartitions.desactivado": false
+      },
+      "config_valida": true,
+      "particiones_efectivas": false,
+      "repeticiones": 5,
+      "mediana_ms": 1215.73,
+      "promedio_ms": 1196.7,
+      "std_ms": 35.27,
+      "min_ms": 1151.07,
+      "max_ms": 1229.97,
+      "resultado_verificado": 28,
+      "throughput_filas_s": 504981.0,
+      "speedup_vs_default": 1.46
+    }
+  ],
+  "estado": "OK",
+  "duracion_s": 51.5,
+  "fuente": "TOTAL",
+  "tabla_fuente": "workspace.bigdata_experiments.silver_movimientos_total",
+  "modo": "completo",
+  "motor": "Apache Spark 4.2.0",
+  "fecha_ejecucion": "2026-11-26 22:22:42",
+  "entorno": {
+    "soporta_cache": true,
+    "configs_modificables": {
+      "spark.sql.shuffle.partitions": true,
+      "spark.sql.adaptive.enabled": false,
+      "spark.sql.autoBroadcastJoinThreshold": false
+    }
+  }
+}

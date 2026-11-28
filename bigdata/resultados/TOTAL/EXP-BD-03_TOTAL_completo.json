@@ -1,0 +1,57 @@
+{
+  "id": "EXP-BD-03",
+  "integrante": "Montalvo Abrego, Camila Nadine",
+  "titulo": "Partition Pruning por mes y caché en memoria para dashboards",
+  "dataset_filas": 1227840,
+  "consultas_por_rafaga": 4,
+  "escenarios": [
+    {
+      "escenario": "E1: CSV sin particionar ni caché (Full Scan x4)",
+      "repeticiones": 5,
+      "mediana_ms": 4296.92,
+      "promedio_ms": 4395.34,
+      "std_ms": 288.73,
+      "min_ms": 4207.6,
+      "max_ms": 4907.39,
+      "resultado_verificado": 33,
+      "speedup_vs_e1": 1.0
+    },
+    {
+      "escenario": "E2: Parquet particionado por mes (Partition Pruning)",
+      "repeticiones": 5,
+      "mediana_ms": 2609.32,
+      "promedio_ms": 2618.87,
+      "std_ms": 55.42,
+      "min_ms": 2568.77,
+      "max_ms": 2709.73,
+      "resultado_verificado": 33,
+      "speedup_vs_e1": 1.65
+    },
+    {
+      "escenario": "E3: Pruning + persist MEMORY_AND_DISK",
+      "repeticiones": 5,
+      "mediana_ms": 2314.87,
+      "promedio_ms": 2317.14,
+      "std_ms": 67.47,
+      "min_ms": 2233.61,
+      "max_ms": 2401.56,
+      "resultado_verificado": 33,
+      "speedup_vs_e1": 1.86
+    }
+  ],
+  "estado": "OK",
+  "duracion_s": 68.6,
+  "fuente": "TOTAL",
+  "tabla_fuente": "workspace.bigdata_experiments.silver_movimientos_total",
+  "modo": "completo",
+  "motor": "Apache Spark 4.2.0",
+  "fecha_ejecucion": "2026-11-25 18:43:22",
+  "entorno": {
+    "soporta_cache": true,
+    "configs_modificables": {
+      "spark.sql.shuffle.partitions": true,
+      "spark.sql.adaptive.enabled": false,
+      "spark.sql.autoBroadcastJoinThreshold": false
+    }
+  }
+}
