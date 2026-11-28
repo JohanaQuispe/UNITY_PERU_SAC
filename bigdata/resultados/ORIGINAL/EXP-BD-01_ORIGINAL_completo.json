@@ -1,0 +1,62 @@
+{
+  "id": "EXP-BD-01",
+  "integrante": "Quispe Ruiz, Johana Carolina",
+  "titulo": "Formatos de persistencia: CSV vs JSON vs Parquet (Snappy)",
+  "dataset_filas": 106960,
+  "escenarios": [
+    {
+      "escenario": "CSV (Texto plano sin compresión)",
+      "filas": 106960,
+      "tamano_disco_kb": 11983.23,
+      "escritura_ms": 1970.63,
+      "lectura_mediana_ms": 1431.38,
+      "lectura_min_ms": 1351.89,
+      "lectura_max_ms": 1525.41,
+      "std_ms": 65.16,
+      "tpp_energia_verificado": 3.4456,
+      "reduccion_espacio_pct": 0.0,
+      "speedup_lectura_vs_csv": 1.0
+    },
+    {
+      "escenario": "JSON (Semiestructurado por líneas)",
+      "filas": 106960,
+      "tamano_disco_kb": 45079.8,
+      "escritura_ms": 2024.54,
+      "lectura_mediana_ms": 1062.95,
+      "lectura_min_ms": 1021.27,
+      "lectura_max_ms": 1212.14,
+      "std_ms": 76.01,
+      "tpp_energia_verificado": 3.4456,
+      "reduccion_espacio_pct": -276.2,
+      "speedup_lectura_vs_csv": 1.35
+    },
+    {
+      "escenario": "Parquet + Snappy (Columnar Medallion)",
+      "filas": 106960,
+      "tamano_disco_kb": 120.51,
+      "escritura_ms": 1362.5,
+      "lectura_mediana_ms": 850.31,
+      "lectura_min_ms": 783.9,
+      "lectura_max_ms": 878.52,
+      "std_ms": 36.29,
+      "tpp_energia_verificado": 3.4456,
+      "reduccion_espacio_pct": 99.0,
+      "speedup_lectura_vs_csv": 1.68
+    }
+  ],
+  "estado": "OK",
+  "duracion_s": 35.0,
+  "fuente": "ORIGINAL",
+  "tabla_fuente": "workspace.bigdata_experiments.silver_movimientos",
+  "modo": "completo",
+  "motor": "Apache Spark 4.2.0",
+  "fecha_ejecucion": "2026-11-25 18:46:37",
+  "entorno": {
+    "soporta_cache": true,
+    "configs_modificables": {
+      "spark.sql.shuffle.partitions": true,
+      "spark.sql.adaptive.enabled": false,
+      "spark.sql.autoBroadcastJoinThreshold": false
+    }
+  }
+}

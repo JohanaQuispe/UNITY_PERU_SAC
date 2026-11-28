@@ -1,0 +1,59 @@
+{
+  "id": "EXP-BD-02",
+  "integrante": "Sotelo Espinoza, Leoneld Mathias",
+  "titulo": "Python UDF vs Spark SQL vs API nativa en Capa Silver",
+  "dataset_filas": 460440,
+  "escenarios": [
+    {
+      "escenario": "E1: Python UDF fila a fila",
+      "repeticiones": 5,
+      "mediana_ms": 2495.09,
+      "promedio_ms": 2496.3,
+      "std_ms": 40.51,
+      "min_ms": 2461.14,
+      "max_ms": 2562.57,
+      "resultado_verificado": 460440,
+      "throughput_filas_s": 184538.0,
+      "speedup_vs_udf": 1.0
+    },
+    {
+      "escenario": "E2: Spark SQL declarativo (CASE WHEN)",
+      "repeticiones": 5,
+      "mediana_ms": 517.44,
+      "promedio_ms": 514.35,
+      "std_ms": 29.02,
+      "min_ms": 480.32,
+      "max_ms": 545.03,
+      "resultado_verificado": 460440,
+      "throughput_filas_s": 889842.0,
+      "speedup_vs_udf": 4.82
+    },
+    {
+      "escenario": "E3: API nativa DataFrames (F.when)",
+      "repeticiones": 5,
+      "mediana_ms": 628.5,
+      "promedio_ms": 627.61,
+      "std_ms": 32.46,
+      "min_ms": 591.0,
+      "max_ms": 663.25,
+      "resultado_verificado": 460440,
+      "throughput_filas_s": 732601.0,
+      "speedup_vs_udf": 3.97
+    }
+  ],
+  "estado": "OK",
+  "duracion_s": 38.2,
+  "fuente": "TOTAL",
+  "tabla_fuente": "workspace.bigdata_experiments.silver_movimientos_total",
+  "modo": "completo",
+  "motor": "Apache Spark 4.2.0",
+  "fecha_ejecucion": "2026-11-25 18:21:39",
+  "entorno": {
+    "soporta_cache": true,
+    "configs_modificables": {
+      "spark.sql.shuffle.partitions": true,
+      "spark.sql.adaptive.enabled": false,
+      "spark.sql.autoBroadcastJoinThreshold": false
+    }
+  }
+}
