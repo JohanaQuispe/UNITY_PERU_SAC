@@ -3,7 +3,7 @@
 Solución de procesamiento y análisis de datos del almacén en **Databricks** con **Apache Spark (PySpark)**, con tablas Delta en **Unity Catalog**. Incluye generación de datos sintéticos, análisis exploratorio, cinco experimentos de rendimiento, consolidación de resultados y análisis de indicadores con Genie.
 
 ## Documentos de análisis
-
+- [Análisis exploratorio (EDA)](https://drive.google.com/file/d/16LR54wGKNMq8K5QhS_6Ienh2fqmFvvu4/view?usp=sharing)
 - [01_BD_EXP: análisis de los cinco experimentos](https://drive.google.com/file/d/1vbKU0BQuOBMvJ1hP08HkKLV0x2k9HF_F/view?usp=sharing)
 - [02_BD_ANALISIS: análisis completo del almacén](https://drive.google.com/file/d/1f_lAP4kW906FboVQV0LOFEREcKFSr9lI/view?usp=sharing)
 
