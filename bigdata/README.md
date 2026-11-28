@@ -82,8 +82,4 @@ Los valores siguientes corresponden a los archivos JSON de ejecución y están r
 | EXP-BD-04 | Throughput en x100 (registros/s) | 2.81 millones | 3.43 millones |
 | EXP-BD-05 | BroadcastHashJoin vs SortMergeJoin (speedup) | 1.29x | 1.46x |
 
-<<<<<<< HEAD
 El experimento EXP-BD-04 no presenta speedup. El resultado se interpreta a partir del tiempo y el throughput: el tiempo mediano se mantiene aproximadamente entre 1,000 y 1,450 ms al pasar de x1 a x100.
-=======
-EXP-BD-04 no tiene speedup. Su resultado se lee en tiempo y throughput: el tiempo mediano se mantiene entre 1,000 y 1,450 ms al pasar de x1 a x100.
->>>>>>> 0a15a4fef9c2b365495fb4290ec3743f340e0158
