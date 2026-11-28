@@ -93,16 +93,6 @@ flowchart LR
 | 🔍 [`analisis/`](analisis) | Scripts de verificación de KPI y de escalamiento |
 | 📚 [`docs/`](docs) | Informe, presentación y guion de defensa |
 
-## 📦 Entregables
-
-| Entregable | Ubicación |
-| :-- | :-- |
-| 📝 Informe del proyecto | [`docs/Informe_Proyecto_BI_UnityPeru.docx`](docs/Informe_Proyecto_BI_UnityPeru.docx) |
-| 🎤 Presentación (5 min) | [`docs/Presentacion_BI.pptx`](docs/Presentacion_BI.pptx) |
-| 🔁 Procedimiento de replicación | [`REPLICACION.md`](REPLICACION.md) |
-| 🎬 Guion de la demostración (10 min) | [`REPLICACION.md`](REPLICACION.md), sección 8 |
-| 📈 Dashboard construido | [`powerbi/Dashboard_Almacen_BI.pbix`](powerbi/Dashboard_Almacen_BI.pbix) |
-
 ## 👥 Equipo
 
 | Integrante | Participación |
